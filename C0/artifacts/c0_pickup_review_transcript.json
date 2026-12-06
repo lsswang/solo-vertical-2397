@@ -1,0 +1,1092 @@
+{
+  "title": "C0 closed-order readback and pickup cabinet rehearsal",
+  "generated_for": "C0 Git worktree /workspace/C0",
+  "chosen_route": "day_of_inventory_check_then_signed_release",
+  "checks": [
+    {
+      "name": "day shift really settles WO-X with one six-unit refund",
+      "ok": true,
+      "detail": "refund/6"
+    },
+    {
+      "name": "the true refund payment is attached to the original account",
+      "ok": true,
+      "detail": "receipts=1 remaining=0"
+    },
+    {
+      "name": "C0 second shift reads the completed result by original work-order number",
+      "ok": true,
+      "detail": "lookup=refund"
+    },
+    {
+      "name": "handover carries the trusted B1 root",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readback does not issue a second payment",
+      "ok": true,
+      "detail": "[PaymentReceipt(workorder='WO-X', payer='bob', amount_units=6, issued_at='2026-12-06T07:45:00Z', evidence='cancellation receipt')]"
+    },
+    {
+      "name": "withheld supporting order is honestly PENDING with seq 12 gap",
+      "ok": true,
+      "detail": "((12, 12),)"
+    },
+    {
+      "name": "unresolved work survives shift handover as the same pending decision",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the inherited pending order continues through a late cross-batch receipt",
+      "ok": true,
+      "detail": "refund/6"
+    },
+    {
+      "name": "resolved pending request is cleared from the open queue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cabinet shift handover preserves the one sealed L-01 slot and names BOX-02 label",
+      "ok": true,
+      "detail": "EVT-0009"
+    },
+    {
+      "name": "cabinet performs its own same-type inventory check (three Chronos-2397)",
+      "ok": true,
+      "detail": "{'Chronos-2397': 3}"
+    },
+    {
+      "name": "original-number query against cabinet objects exposes the exact item and a transposed tag",
+      "ok": true,
+      "detail": "['SN-2397-0012', 'SN-2397-0014']"
+    },
+    {
+      "name": "old ledger evidence issues a verifiable pickup prerequisite",
+      "ok": true,
+      "detail": "053201e4a0030b2e"
+    },
+    {
+      "name": "certificate jointly binds completion, original serial and supplement reason",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "same-model and same six-unit settlement cannot hand another watch to Bob",
+      "ok": true,
+      "detail": "scanned 'SN-2397-0014' is not the original specimen 'SN-2397-0012' for 'WO-X'; same model/amount cannot substitute identities"
+    },
+    {
+      "name": "rejected substitution leaves both objects in their custody states",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "late inventory corrections are appended as new correction records and update slot projection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "misassigned same-type watch is quarantined and restored to Dana's preparation slot",
+      "ok": true,
+      "detail": "EVT-0016"
+    },
+    {
+      "name": "pickup-day inventory still accounts for all three same-type watches",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at release time original number and current cabinet objects agree on SN-0012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "valid in-window proxy and day-of scan produce one exact-serial release",
+      "ok": true,
+      "detail": "74dfb1c65e5f4017"
+    },
+    {
+      "name": "release really changes custody, slot and conveyor state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the promised delivery and signed release are one effective idempotent action",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "correction/remediation never rewrites the old certificate or signed payment result",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 24,
+  "total": 24,
+  "closed_readback": {
+    "workorder": "WO-X",
+    "day_decision": {
+      "status": "refund",
+      "reason": "reversible deposit taken against a recorded cancellation",
+      "workorder": "WO-X",
+      "amount_units": 6,
+      "basis": "cancellation_receipt",
+      "missing": [],
+      "payment": {
+        "workorder": "WO-X",
+        "payer": "bob",
+        "amount_units": 6,
+        "issued_at": "2026-12-06T07:45:00Z",
+        "evidence": "cancellation receipt"
+      }
+    },
+    "second_shift_lookup": {
+      "status": "refund",
+      "reason": "reversible deposit taken against a recorded cancellation",
+      "workorder": "WO-X",
+      "amount_units": 6,
+      "basis": "cancellation_receipt",
+      "missing": [],
+      "payment": {
+        "workorder": "WO-X",
+        "payer": "bob",
+        "amount_units": 6,
+        "issued_at": "2026-12-06T07:45:00Z",
+        "evidence": "cancellation receipt"
+      }
+    },
+    "same_payment_object": true,
+    "account_payment_receipts": [
+      {
+        "workorder": "WO-X",
+        "payer": "bob",
+        "amount_units": 6,
+        "issued_at": "2026-12-06T07:45:00Z",
+        "evidence": "cancellation receipt"
+      }
+    ]
+  },
+  "pending_continuation": {
+    "initial_pending": {
+      "status": "pending",
+      "reason": "uncovered ranges remain in the requested window",
+      "workorder": "WO-X",
+      "amount_units": 0,
+      "basis": "uncovered_ranges",
+      "missing": [
+        [
+          12,
+          12
+        ]
+      ],
+      "payment": null
+    },
+    "resolved_after_late_backfill": {
+      "status": "refund",
+      "reason": "reversible deposit taken against a recorded cancellation",
+      "workorder": "WO-X",
+      "amount_units": 6,
+      "basis": "cancellation_receipt",
+      "missing": [],
+      "payment": {
+        "workorder": "WO-X",
+        "payer": "bob",
+        "amount_units": 6,
+        "issued_at": "2026-12-06T08:25:00Z",
+        "evidence": "cancellation receipt"
+      }
+    }
+  },
+  "pickup": {
+    "shift_handover": {
+      "handover_id": "CAB-HO-C0",
+      "at": "2026-12-06T08:08:00Z",
+      "from_shift": "early-refund-shift",
+      "to_shift": "second-pickup-shift",
+      "preserved_slot_ids": [
+        "L-01"
+      ],
+      "sealed_specimen_serials": [
+        "SN-2397-0012"
+      ],
+      "pending_label_locations": [
+        "BOX-02"
+      ],
+      "event_id": "EVT-0009"
+    },
+    "certificate": {
+      "cert_id": "PC-C0-WO-X-0012",
+      "issued_at": "2026-12-06T08:15:00Z",
+      "store_id": "S1",
+      "workorder": "WO-X",
+      "payer": "bob",
+      "specimen_serial": "SN-2397-0012",
+      "specimen_model": "Chronos-2397",
+      "route": "day_of_inventory_release",
+      "registration": {
+        "registration_id": "REG-SN-2397-0012",
+        "workorder": "WO-X",
+        "serial": "SN-2397-0012",
+        "model": "Chronos-2397",
+        "status": "needs_supplement",
+        "reason_code": "late_count_and_paper_label_pending",
+        "reason": "本次 WO-X 真实结清已由第二班按原号回查；原标本 SN-2397-0012 的柜内登记仍需并入晚到盘点纠错，并在取件当天核对 L-01 现物后补签。",
+        "required_action": "apply late corrections, run a day-of actual cabinet scan, and release only the serial bound to this certificate"
+      },
+      "decision_status": "refund",
+      "decision_basis": "cancellation_receipt",
+      "decision_reason": "reversible deposit taken against a recorded cancellation",
+      "amount_units": 6,
+      "payment": {
+        "workorder": "WO-X",
+        "payer": "bob",
+        "amount_units": 6,
+        "issued_at": "2026-12-06T07:45:00Z",
+        "evidence": "cancellation receipt"
+      },
+      "payment_hash": "13926a52b6a44483fdae93db45beab556b93b210932c8e7685c55732c66b24db",
+      "batch_id": "B1",
+      "version": 1,
+      "seq": 12,
+      "root": "3fd7cf4e414d211afd47b756b29e463423054c113f9f57f6f02fc9bc6433a444",
+      "tree_size": 3,
+      "proof": {
+        "batch_id": "B1",
+        "root": "3fd7cf4e414d211afd47b756b29e463423054c113f9f57f6f02fc9bc6433a444",
+        "version": 1,
+        "index": 1,
+        "tree_size": 3,
+        "leaf_hash": "ff6ef05d7ebed6edafd70a0f5c07ef0122df590ce2e25347ff8066e2fa154c78",
+        "path": [
+          "6558c57848d799b0d1a6eaa25b0cd5a63102d9f61a8a4989277b587e2c31908f",
+          "41747ddd3882ee5e45f654e41e42b77fe27f7eed6ec711b8f98cc4c2c2a2ec22"
+        ],
+        "receipt": {
+          "store_id": "S1",
+          "seq": 12,
+          "kind": "cancel",
+          "workorder": "WO-X",
+          "payer": "bob",
+          "deposit_units": 6,
+          "at": "2026-11-01T10:00:00Z"
+        }
+      },
+      "header": {
+        "batch_id": "B1",
+        "seq_start": 11,
+        "seq_end": 13,
+        "root": "3fd7cf4e414d211afd47b756b29e463423054c113f9f57f6f02fc9bc6433a444",
+        "tree_size": 3,
+        "committed_at": "2026-11-01T12:00:00Z",
+        "addresses": [
+          "S1-front"
+        ],
+        "version": 1
+      },
+      "cert_hash": "053201e4a0030b2e034282d5be9c34d1efecdcf0c2771d61408ebd85b2189405"
+    },
+    "wrong_scan_rejection": "scanned 'SN-2397-0014' is not the original specimen 'SN-2397-0012' for 'WO-X'; same model/amount cannot substitute identities",
+    "corrections": {
+      "CORR-C0-01": {
+        "correction_id": "CORR-C0-01",
+        "at": "2026-12-06T09:05:00Z",
+        "source": "late-physical-count-sheet-2026-12-06",
+        "serial": "SN-2397-0013",
+        "reason": "晚到盘点确认 BOX-02 纸签属于 WO-OTHER-13/Carol",
+        "changes": [
+          {
+            "field": "label_status",
+            "before": "pending_confirmation",
+            "after": "confirmed"
+          }
+        ],
+        "event_id": "EVT-0012"
+      },
+      "CORR-C0-02": {
+        "correction_id": "CORR-C0-02",
+        "at": "2026-12-06T09:05:00Z",
+        "source": "late-physical-count-sheet-2026-12-06",
+        "serial": "SN-2397-0014",
+        "reason": "晚到盘点纠错：同型表纸签串到 WO-X；实物序列号属于 Dana 的 WO-OTHER-14",
+        "changes": [
+          {
+            "field": "label_workorder",
+            "before": "WO-X",
+            "after": "WO-OTHER-14"
+          }
+        ],
+        "event_id": "EVT-0013"
+      }
+    },
+    "remediation": {
+      "case_id": "REM-C0-01",
+      "at": "2026-12-06T09:10:00Z",
+      "correction_id": "CORR-C0-02",
+      "wrong_serial": "SN-2397-0014",
+      "old_allocation_ref": "PAPER-TAG-SN-2397-0014-WO-X",
+      "rightful_workorder": "WO-OTHER-14",
+      "rightful_payer": "dana",
+      "actions": [
+        "quarantine_wrongly_allocated_specimen",
+        "move_to_rightful_preparation_slot",
+        "append_new_remediation_record"
+      ],
+      "event_id": "EVT-0016",
+      "note": "Correct the transposed paper allocation with new cabinet events; the old WO-X certificate and payment voucher remain untouched."
+    },
+    "release": {
+      "release_id": "REL-C0-WO-X-0012",
+      "cert_id": "PC-C0-WO-X-0012",
+      "workorder": "WO-X",
+      "payer": "bob",
+      "serial": "SN-2397-0012",
+      "model": "Chronos-2397",
+      "slot_id": "L-01",
+      "actor": "mia",
+      "actor_role": "proxy",
+      "recipient": "bob",
+      "released_at": "2026-12-06T10:00:00Z",
+      "inventory_check_id": "CHECK-PICKUP-DAY-1000",
+      "delivery_action_id": "DEL-C0-WO-X-0012",
+      "event_id": "EVT-0021",
+      "receipt_hash": "74dfb1c65e5f40170b908fd7a92251528d96b701e31f79f282c8d582e18ab4cc"
+    },
+    "replay_same_release": true,
+    "replay_execution": {
+      "action_id": "DEL-C0-WO-X-0012",
+      "workorder": "WO-X",
+      "serial": "SN-2397-0012",
+      "executed_at": "2026-12-06T10:00:00Z",
+      "event_id": "EVT-0020",
+      "already_executed": true
+    },
+    "cabinet_snapshot": {
+      "cabinet_id": "CAB-2397-C0",
+      "slots": [
+        {
+          "slot_id": "L-01",
+          "zone": "locker",
+          "occupant_serial": null,
+          "sealed": false,
+          "label_status": "confirmed",
+          "paper_label_ref": "PAPER-L-01-SEALED"
+        },
+        {
+          "slot_id": "BOX-02",
+          "zone": "box",
+          "occupant_serial": "SN-2397-0013",
+          "sealed": false,
+          "label_status": "confirmed",
+          "paper_label_ref": "PAPER-BOX-02-UNCONFIRMED"
+        },
+        {
+          "slot_id": "TRAY-DANA",
+          "zone": "pickup-tray",
+          "occupant_serial": "SN-2397-0014",
+          "sealed": true,
+          "label_status": "confirmed",
+          "paper_label_ref": "PAPER-TRAY-DANA"
+        }
+      ],
+      "items": [
+        {
+          "spec": {
+            "model": "Chronos-2397",
+            "serial": "SN-2397-0012",
+            "workorder": "WO-X",
+            "payer": "bob",
+            "settlement_units": 6
+          },
+          "state": "released",
+          "slot_id": null,
+          "last_slot_id": "L-01",
+          "sealed": true,
+          "location": "released",
+          "label_workorder": "WO-X",
+          "label_status": "confirmed",
+          "allocated_workorder": "WO-X",
+          "version": 4
+        },
+        {
+          "spec": {
+            "model": "Chronos-2397",
+            "serial": "SN-2397-0013",
+            "workorder": "WO-OTHER-13",
+            "payer": "carol",
+            "settlement_units": 3
+          },
+          "state": "stored",
+          "slot_id": "BOX-02",
+          "last_slot_id": null,
+          "sealed": false,
+          "location": "BOX-02",
+          "label_workorder": "WO-OTHER-13",
+          "label_status": "confirmed",
+          "allocated_workorder": "WO-OTHER-13",
+          "version": 2
+        },
+        {
+          "spec": {
+            "model": "Chronos-2397",
+            "serial": "SN-2397-0014",
+            "workorder": "WO-OTHER-14",
+            "payer": "dana",
+            "settlement_units": 6
+          },
+          "state": "ready_at_pickup",
+          "slot_id": "TRAY-DANA",
+          "last_slot_id": "TRAY-DANA",
+          "sealed": true,
+          "location": "TRAY-DANA",
+          "label_workorder": "WO-OTHER-14",
+          "label_status": "confirmed",
+          "allocated_workorder": "WO-OTHER-14",
+          "version": 5
+        }
+      ],
+      "checks": {
+        "CHECK-SHIFT-0810": {
+          "check_id": "CHECK-SHIFT-0810",
+          "at": "2026-12-06T08:10:00Z",
+          "cabinet_id": "CAB-2397-C0",
+          "rows": [
+            {
+              "serial": "SN-2397-0012",
+              "model": "Chronos-2397",
+              "workorder": "WO-X",
+              "payer": "bob",
+              "state": "stored",
+              "slot_id": "L-01",
+              "label_workorder": "WO-X",
+              "label_status": "confirmed",
+              "allocated_workorder": "WO-X"
+            },
+            {
+              "serial": "SN-2397-0013",
+              "model": "Chronos-2397",
+              "workorder": "WO-OTHER-13",
+              "payer": "carol",
+              "state": "stored",
+              "slot_id": "BOX-02",
+              "label_workorder": "WO-OTHER-13",
+              "label_status": "pending_confirmation",
+              "allocated_workorder": "WO-OTHER-13"
+            },
+            {
+              "serial": "SN-2397-0014",
+              "model": "Chronos-2397",
+              "workorder": "WO-OTHER-14",
+              "payer": "dana",
+              "state": "ready_at_pickup",
+              "slot_id": "TRAY-DANA",
+              "label_workorder": "WO-X",
+              "label_status": "confirmed",
+              "allocated_workorder": "WO-OTHER-14"
+            }
+          ],
+          "same_type_counts": {
+            "Chronos-2397": 3
+          },
+          "serials": [
+            "SN-2397-0012",
+            "SN-2397-0013",
+            "SN-2397-0014"
+          ],
+          "note": "C0 handover same-type object count"
+        },
+        "CHECK-PICKUP-DAY-1000": {
+          "check_id": "CHECK-PICKUP-DAY-1000",
+          "at": "2026-12-06T10:00:00Z",
+          "cabinet_id": "CAB-2397-C0",
+          "rows": [
+            {
+              "serial": "SN-2397-0012",
+              "model": "Chronos-2397",
+              "workorder": "WO-X",
+              "payer": "bob",
+              "state": "stored",
+              "slot_id": "L-01",
+              "label_workorder": "WO-X",
+              "label_status": "confirmed",
+              "allocated_workorder": "WO-X"
+            },
+            {
+              "serial": "SN-2397-0013",
+              "model": "Chronos-2397",
+              "workorder": "WO-OTHER-13",
+              "payer": "carol",
+              "state": "stored",
+              "slot_id": "BOX-02",
+              "label_workorder": "WO-OTHER-13",
+              "label_status": "confirmed",
+              "allocated_workorder": "WO-OTHER-13"
+            },
+            {
+              "serial": "SN-2397-0014",
+              "model": "Chronos-2397",
+              "workorder": "WO-OTHER-14",
+              "payer": "dana",
+              "state": "ready_at_pickup",
+              "slot_id": "TRAY-DANA",
+              "label_workorder": "WO-OTHER-14",
+              "label_status": "confirmed",
+              "allocated_workorder": "WO-OTHER-14"
+            }
+          ],
+          "same_type_counts": {
+            "Chronos-2397": 3
+          },
+          "serials": [
+            "SN-2397-0012",
+            "SN-2397-0013",
+            "SN-2397-0014"
+          ],
+          "note": "actual cabinet scan immediately before signing pickup"
+        }
+      },
+      "corrections": {
+        "CORR-C0-01": {
+          "correction_id": "CORR-C0-01",
+          "at": "2026-12-06T09:05:00Z",
+          "source": "late-physical-count-sheet-2026-12-06",
+          "serial": "SN-2397-0013",
+          "reason": "晚到盘点确认 BOX-02 纸签属于 WO-OTHER-13/Carol",
+          "changes": [
+            {
+              "field": "label_status",
+              "before": "pending_confirmation",
+              "after": "confirmed"
+            }
+          ],
+          "event_id": "EVT-0012"
+        },
+        "CORR-C0-02": {
+          "correction_id": "CORR-C0-02",
+          "at": "2026-12-06T09:05:00Z",
+          "source": "late-physical-count-sheet-2026-12-06",
+          "serial": "SN-2397-0014",
+          "reason": "晚到盘点纠错：同型表纸签串到 WO-X；实物序列号属于 Dana 的 WO-OTHER-14",
+          "changes": [
+            {
+              "field": "label_workorder",
+              "before": "WO-X",
+              "after": "WO-OTHER-14"
+            }
+          ],
+          "event_id": "EVT-0013"
+        }
+      },
+      "proxies": {
+        "PROXY-MIA": {
+          "proxy_id": "PROXY-MIA",
+          "workorder": "WO-X",
+          "principal": "bob",
+          "agent": "mia",
+          "valid_from": "2026-12-06T00:00:00Z",
+          "expires_at": "2026-12-07T12:00:00Z",
+          "authorized_serials": [
+            "SN-2397-0012"
+          ]
+        }
+      },
+      "shift_handovers": {
+        "CAB-HO-C0": {
+          "handover_id": "CAB-HO-C0",
+          "at": "2026-12-06T08:08:00Z",
+          "from_shift": "early-refund-shift",
+          "to_shift": "second-pickup-shift",
+          "preserved_slot_ids": [
+            "L-01"
+          ],
+          "sealed_specimen_serials": [
+            "SN-2397-0012"
+          ],
+          "pending_label_locations": [
+            "BOX-02"
+          ],
+          "event_id": "EVT-0009"
+        }
+      },
+      "promises": {
+        "DEL-C0-WO-X-0012": {
+          "action_id": "DEL-C0-WO-X-0012",
+          "workorder": "WO-X",
+          "serial": "SN-2397-0012",
+          "recipient": "bob",
+          "promised_at": "2026-12-06T10:00:00Z",
+          "belt_id": "BELT-C0",
+          "status": "executed",
+          "executed_at": "2026-12-06T10:00:00Z",
+          "event_id": "EVT-0020"
+        }
+      },
+      "releases": {
+        "REL-C0-WO-X-0012": {
+          "release_id": "REL-C0-WO-X-0012",
+          "cert_id": "PC-C0-WO-X-0012",
+          "workorder": "WO-X",
+          "payer": "bob",
+          "serial": "SN-2397-0012",
+          "model": "Chronos-2397",
+          "slot_id": "L-01",
+          "actor": "mia",
+          "actor_role": "proxy",
+          "recipient": "bob",
+          "released_at": "2026-12-06T10:00:00Z",
+          "inventory_check_id": "CHECK-PICKUP-DAY-1000",
+          "delivery_action_id": "DEL-C0-WO-X-0012",
+          "event_id": "EVT-0021",
+          "receipt_hash": "74dfb1c65e5f40170b908fd7a92251528d96b701e31f79f282c8d582e18ab4cc"
+        }
+      },
+      "remediations": {
+        "REM-C0-01": {
+          "case_id": "REM-C0-01",
+          "at": "2026-12-06T09:10:00Z",
+          "correction_id": "CORR-C0-02",
+          "wrong_serial": "SN-2397-0014",
+          "old_allocation_ref": "PAPER-TAG-SN-2397-0014-WO-X",
+          "rightful_workorder": "WO-OTHER-14",
+          "rightful_payer": "dana",
+          "actions": [
+            "quarantine_wrongly_allocated_specimen",
+            "move_to_rightful_preparation_slot",
+            "append_new_remediation_record"
+          ],
+          "event_id": "EVT-0016",
+          "note": "Correct the transposed paper allocation with new cabinet events; the old WO-X certificate and payment voucher remain untouched."
+        }
+      },
+      "belt": {
+        "belt_id": "BELT-C0",
+        "position": "connected",
+        "stage": "idle",
+        "loaded_serial": null
+      },
+      "events": [
+        {
+          "sequence": 1,
+          "event_id": "EVT-0001",
+          "at": "2026-12-06T08:05:00Z",
+          "kind": "conveyor_connected",
+          "actor": "cabinet-operator",
+          "workorder": null,
+          "serial": null,
+          "slot_id": null,
+          "details": {
+            "belt_id": "BELT-C0",
+            "position": "connected"
+          },
+          "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "event_hash": "72770619ad53c6fb7c29d51307fa2e59bd5e16174ab1f6380b24d82ca6370533"
+        },
+        {
+          "sequence": 2,
+          "event_id": "EVT-0002",
+          "at": "2026-12-06T07:35:00Z",
+          "kind": "specimen_received",
+          "actor": "intake-clerk",
+          "workorder": "WO-X",
+          "serial": "SN-2397-0012",
+          "slot_id": "L-01",
+          "details": {
+            "model": "Chronos-2397",
+            "payer": "bob",
+            "sealed": true,
+            "label_status": "confirmed",
+            "same_type_key": "Chronos-2397"
+          },
+          "prev_hash": "72770619ad53c6fb7c29d51307fa2e59bd5e16174ab1f6380b24d82ca6370533",
+          "event_hash": "5043b2fc2e86ae9be4e22f0a8776146bdd1c194166ef92862c74931aa0f0c474"
+        },
+        {
+          "sequence": 3,
+          "event_id": "EVT-0003",
+          "at": "2026-12-06T07:35:00Z",
+          "kind": "custody_sealed",
+          "actor": "intake-clerk",
+          "workorder": "WO-X",
+          "serial": "SN-2397-0012",
+          "slot_id": "L-01",
+          "details": {
+            "sealed": true
+          },
+          "prev_hash": "5043b2fc2e86ae9be4e22f0a8776146bdd1c194166ef92862c74931aa0f0c474",
+          "event_hash": "c2fbb8e1b01950aa56c70522825ed80ac7bb1e63caf1c769b52111d15ddb5813"
+        },
+        {
+          "sequence": 4,
+          "event_id": "EVT-0004",
+          "at": "2026-12-06T07:40:00Z",
+          "kind": "specimen_received",
+          "actor": "intake-clerk",
+          "workorder": "WO-OTHER-13",
+          "serial": "SN-2397-0013",
+          "slot_id": "BOX-02",
+          "details": {
+            "model": "Chronos-2397",
+            "payer": "carol",
+            "sealed": false,
+            "label_status": "pending_confirmation",
+            "same_type_key": "Chronos-2397"
+          },
+          "prev_hash": "c2fbb8e1b01950aa56c70522825ed80ac7bb1e63caf1c769b52111d15ddb5813",
+          "event_hash": "ba532efb04d6452bc91cb68e44de60cd01f8bb84d2d2a89db5777450f61d6c27"
+        },
+        {
+          "sequence": 5,
+          "event_id": "EVT-0005",
+          "at": "2026-12-06T07:42:00Z",
+          "kind": "specimen_received",
+          "actor": "intake-clerk",
+          "workorder": "WO-OTHER-14",
+          "serial": "SN-2397-0014",
+          "slot_id": "TRAY-DANA",
+          "details": {
+            "model": "Chronos-2397",
+            "payer": "dana",
+            "sealed": true,
+            "label_status": "confirmed",
+            "same_type_key": "Chronos-2397"
+          },
+          "prev_hash": "ba532efb04d6452bc91cb68e44de60cd01f8bb84d2d2a89db5777450f61d6c27",
+          "event_hash": "1ea9912a6b920063769ee159a77d676b2406b04d60f5a6b69d3d155118f0c160"
+        },
+        {
+          "sequence": 6,
+          "event_id": "EVT-0006",
+          "at": "2026-12-06T07:42:00Z",
+          "kind": "custody_sealed",
+          "actor": "intake-clerk",
+          "workorder": "WO-OTHER-14",
+          "serial": "SN-2397-0014",
+          "slot_id": "TRAY-DANA",
+          "details": {
+            "sealed": true
+          },
+          "prev_hash": "1ea9912a6b920063769ee159a77d676b2406b04d60f5a6b69d3d155118f0c160",
+          "event_hash": "f3689365028ef1fccf4b242f40e08176fe3d157b4dd7f4e780c5afee0a074731"
+        },
+        {
+          "sequence": 7,
+          "event_id": "EVT-0007",
+          "at": "2026-12-06T07:43:00Z",
+          "kind": "specimen_prepared",
+          "actor": "morning-cabinet-clerk",
+          "workorder": "WO-OTHER-14",
+          "serial": "SN-2397-0014",
+          "slot_id": "TRAY-DANA",
+          "details": {
+            "note": "same-model watch already prepared for Dana / WO-OTHER-14",
+            "recipient": "dana"
+          },
+          "prev_hash": "f3689365028ef1fccf4b242f40e08176fe3d157b4dd7f4e780c5afee0a074731",
+          "event_hash": "9d2ad55d044845fccaf579408ffe4b0e0ce600140efdea31fc655f7bbc6ae0b8"
+        },
+        {
+          "sequence": 8,
+          "event_id": "EVT-0008",
+          "at": "2026-12-06T08:06:00Z",
+          "kind": "proxy_registered",
+          "actor": "shift-supervisor",
+          "workorder": "WO-X",
+          "serial": null,
+          "slot_id": null,
+          "details": {
+            "proxy_id": "PROXY-MIA",
+            "principal": "bob",
+            "agent": "mia",
+            "valid_from": "2026-12-06T00:00:00Z",
+            "expires_at": "2026-12-07T12:00:00Z",
+            "authorized_serials": [
+              "SN-2397-0012"
+            ]
+          },
+          "prev_hash": "9d2ad55d044845fccaf579408ffe4b0e0ce600140efdea31fc655f7bbc6ae0b8",
+          "event_hash": "84d6ac5e47c07fdb340e28464b9dd58dfdb571cc90205391560993a0eaa0edf2"
+        },
+        {
+          "sequence": 9,
+          "event_id": "EVT-0009",
+          "at": "2026-12-06T08:08:00Z",
+          "kind": "shift_handover",
+          "actor": "shift-supervisor",
+          "workorder": null,
+          "serial": null,
+          "slot_id": null,
+          "details": {
+            "handover_id": "CAB-HO-C0",
+            "from_shift": "early-refund-shift",
+            "to_shift": "second-pickup-shift",
+            "preserved_slot_ids": [
+              "L-01"
+            ],
+            "sealed_specimen_serials": [
+              "SN-2397-0012"
+            ],
+            "pending_label_locations": [
+              "BOX-02"
+            ]
+          },
+          "prev_hash": "84d6ac5e47c07fdb340e28464b9dd58dfdb571cc90205391560993a0eaa0edf2",
+          "event_hash": "50b46491c15318928f3b34139139bf2247c579cbfd1bbb75fed175f1eed6954a"
+        },
+        {
+          "sequence": 10,
+          "event_id": "EVT-0010",
+          "at": "2026-12-06T08:10:00Z",
+          "kind": "inventory_checked",
+          "actor": "shift-clerk",
+          "workorder": null,
+          "serial": null,
+          "slot_id": null,
+          "details": {
+            "check_id": "CHECK-SHIFT-0810",
+            "same_type_counts": {
+              "Chronos-2397": 3
+            },
+            "serials": [
+              "SN-2397-0012",
+              "SN-2397-0013",
+              "SN-2397-0014"
+            ],
+            "note": "C0 handover same-type object count"
+          },
+          "prev_hash": "50b46491c15318928f3b34139139bf2247c579cbfd1bbb75fed175f1eed6954a",
+          "event_hash": "bee3de1c888c88fb4d983e13259e7351c0629a5e25c5a6aa44c7fc23c94090f0"
+        },
+        {
+          "sequence": 11,
+          "event_id": "EVT-0011",
+          "at": "2026-12-06T08:20:00Z",
+          "kind": "pickup_denied",
+          "actor": "clerk-li",
+          "workorder": "WO-X",
+          "serial": "SN-2397-0014",
+          "slot_id": null,
+          "details": {
+            "cert_id": "PC-C0-WO-X-0012",
+            "reason": "serial_mismatch",
+            "expected_serial": "SN-2397-0012",
+            "model_match": true,
+            "certificate_amount_units": 6,
+            "scanned_settlement_units": 6,
+            "same_settlement_amount": true
+          },
+          "prev_hash": "bee3de1c888c88fb4d983e13259e7351c0629a5e25c5a6aa44c7fc23c94090f0",
+          "event_hash": "934d0e069cef4cfb2f78f91b5b8f6194361c92dd0d525978fe13d5c7f89135c0"
+        },
+        {
+          "sequence": 12,
+          "event_id": "EVT-0012",
+          "at": "2026-12-06T09:05:00Z",
+          "kind": "inventory_corrected",
+          "actor": "inventory-clerk",
+          "workorder": null,
+          "serial": "SN-2397-0013",
+          "slot_id": null,
+          "details": {
+            "correction_id": "CORR-C0-01",
+            "source": "late-physical-count-sheet-2026-12-06",
+            "reason": "晚到盘点确认 BOX-02 纸签属于 WO-OTHER-13/Carol",
+            "changes": [
+              {
+                "field": "label_status",
+                "before": "pending_confirmation",
+                "after": "confirmed"
+              }
+            ]
+          },
+          "prev_hash": "934d0e069cef4cfb2f78f91b5b8f6194361c92dd0d525978fe13d5c7f89135c0",
+          "event_hash": "eb567f1d6615034be2c7753c7126c54f557318d16a73cf274ad711bc9917fed1"
+        },
+        {
+          "sequence": 13,
+          "event_id": "EVT-0013",
+          "at": "2026-12-06T09:05:00Z",
+          "kind": "inventory_corrected",
+          "actor": "inventory-clerk",
+          "workorder": null,
+          "serial": "SN-2397-0014",
+          "slot_id": null,
+          "details": {
+            "correction_id": "CORR-C0-02",
+            "source": "late-physical-count-sheet-2026-12-06",
+            "reason": "晚到盘点纠错：同型表纸签串到 WO-X；实物序列号属于 Dana 的 WO-OTHER-14",
+            "changes": [
+              {
+                "field": "label_workorder",
+                "before": "WO-X",
+                "after": "WO-OTHER-14"
+              }
+            ]
+          },
+          "prev_hash": "eb567f1d6615034be2c7753c7126c54f557318d16a73cf274ad711bc9917fed1",
+          "event_hash": "d5f8e06e1273024ff4b65fc452c3868de7db557fbd6cad841b920e521a2d659d"
+        },
+        {
+          "sequence": 14,
+          "event_id": "EVT-0014",
+          "at": "2026-12-06T09:10:00Z",
+          "kind": "custody_quarantined",
+          "actor": "shift-supervisor",
+          "workorder": "WO-OTHER-14",
+          "serial": "SN-2397-0014",
+          "slot_id": "TRAY-DANA",
+          "details": {
+            "case_id": "REM-C0-01",
+            "correction_id": "CORR-C0-02",
+            "old_allocation_ref": "PAPER-TAG-SN-2397-0014-WO-X",
+            "reason": "late count found a transposed paper allocation; isolate before restore"
+          },
+          "prev_hash": "d5f8e06e1273024ff4b65fc452c3868de7db557fbd6cad841b920e521a2d659d",
+          "event_hash": "16b20061f6c5e6a70547545e2134c1e4ac65b32e049fbd7a504a74b1db43b643"
+        },
+        {
+          "sequence": 15,
+          "event_id": "EVT-0015",
+          "at": "2026-12-06T09:10:00Z",
+          "kind": "custody_restored",
+          "actor": "shift-supervisor",
+          "workorder": "WO-OTHER-14",
+          "serial": "SN-2397-0014",
+          "slot_id": "TRAY-DANA",
+          "details": {
+            "case_id": "REM-C0-01",
+            "rightful_workorder": "WO-OTHER-14",
+            "rightful_payer": "dana",
+            "quarantine_event_id": "EVT-0014"
+          },
+          "prev_hash": "16b20061f6c5e6a70547545e2134c1e4ac65b32e049fbd7a504a74b1db43b643",
+          "event_hash": "972554d5e8e477fbf5ee56021f097daaf4895bb51a549be27e2958d277f772b3"
+        },
+        {
+          "sequence": 16,
+          "event_id": "EVT-0016",
+          "at": "2026-12-06T09:10:00Z",
+          "kind": "misassignment_remediated",
+          "actor": "shift-supervisor",
+          "workorder": "WO-OTHER-14",
+          "serial": "SN-2397-0014",
+          "slot_id": "TRAY-DANA",
+          "details": {
+            "case_id": "REM-C0-01",
+            "correction_id": "CORR-C0-02",
+            "old_allocation_ref": "PAPER-TAG-SN-2397-0014-WO-X",
+            "actions": [
+              "quarantine_wrongly_allocated_specimen",
+              "move_to_rightful_preparation_slot",
+              "append_new_remediation_record"
+            ],
+            "note": "Correct the transposed paper allocation with new cabinet events; the old WO-X certificate and payment voucher remain untouched."
+          },
+          "prev_hash": "972554d5e8e477fbf5ee56021f097daaf4895bb51a549be27e2958d277f772b3",
+          "event_hash": "f79afc9689491a21ea41e8eee55e524f3630bb0ba55e7cfb77caf7c0847474bf"
+        },
+        {
+          "sequence": 17,
+          "event_id": "EVT-0017",
+          "at": "2026-12-06T10:00:00Z",
+          "kind": "inventory_checked",
+          "actor": "day-clerk-lin",
+          "workorder": null,
+          "serial": null,
+          "slot_id": null,
+          "details": {
+            "check_id": "CHECK-PICKUP-DAY-1000",
+            "same_type_counts": {
+              "Chronos-2397": 3
+            },
+            "serials": [
+              "SN-2397-0012",
+              "SN-2397-0013",
+              "SN-2397-0014"
+            ],
+            "note": "actual cabinet scan immediately before signing pickup"
+          },
+          "prev_hash": "f79afc9689491a21ea41e8eee55e524f3630bb0ba55e7cfb77caf7c0847474bf",
+          "event_hash": "8facd2b46ca23aa7ae714405155360679df42244a3ce4004837e195d4ddd84a1"
+        },
+        {
+          "sequence": 18,
+          "event_id": "EVT-0018",
+          "at": "2026-12-06T09:55:00Z",
+          "kind": "delivery_promised",
+          "actor": "shift-supervisor",
+          "workorder": "WO-X",
+          "serial": "SN-2397-0012",
+          "slot_id": null,
+          "details": {
+            "action_id": "DEL-C0-WO-X-0012",
+            "recipient": "bob",
+            "promised_at": "2026-12-06T10:00:00Z",
+            "belt_id": "BELT-C0"
+          },
+          "prev_hash": "8facd2b46ca23aa7ae714405155360679df42244a3ce4004837e195d4ddd84a1",
+          "event_hash": "179822486ecfbd78cfde0fee4bc4834bccb7ddc231e9fc29a82a40d1c4691bb7"
+        },
+        {
+          "sequence": 19,
+          "event_id": "EVT-0019",
+          "at": "2026-12-06T10:00:00Z",
+          "kind": "conveyor_loaded",
+          "actor": "mia",
+          "workorder": "WO-X",
+          "serial": "SN-2397-0012",
+          "slot_id": "L-01",
+          "details": {
+            "action_id": "DEL-C0-WO-X-0012",
+            "belt_id": "BELT-C0",
+            "stage": "intake"
+          },
+          "prev_hash": "179822486ecfbd78cfde0fee4bc4834bccb7ddc231e9fc29a82a40d1c4691bb7",
+          "event_hash": "c21dabc93f19def3d3b352ec506a901f65f1f0d8967ab1dbbf0f4604dc8ec76c"
+        },
+        {
+          "sequence": 20,
+          "event_id": "EVT-0020",
+          "at": "2026-12-06T10:00:00Z",
+          "kind": "delivery_action_executed",
+          "actor": "mia",
+          "workorder": "WO-X",
+          "serial": "SN-2397-0012",
+          "slot_id": null,
+          "details": {
+            "action_id": "DEL-C0-WO-X-0012",
+            "belt_id": "BELT-C0",
+            "belt_position": "at_pickup",
+            "loaded_event_id": "EVT-0019"
+          },
+          "prev_hash": "c21dabc93f19def3d3b352ec506a901f65f1f0d8967ab1dbbf0f4604dc8ec76c",
+          "event_hash": "d402708d662267ba9da7cf13ef46e506e98c2c32b859190d8ae37409c238e5e7"
+        },
+        {
+          "sequence": 21,
+          "event_id": "EVT-0021",
+          "at": "2026-12-06T10:00:00Z",
+          "kind": "pickup_released",
+          "actor": "mia",
+          "workorder": "WO-X",
+          "serial": "SN-2397-0012",
+          "slot_id": "L-01",
+          "details": {
+            "release_id": "REL-C0-WO-X-0012",
+            "cert_id": "PC-C0-WO-X-0012",
+            "receipt_hash": "74dfb1c65e5f40170b908fd7a92251528d96b701e31f79f282c8d582e18ab4cc",
+            "actor_role": "proxy",
+            "recipient": "bob",
+            "inventory_check_id": "CHECK-PICKUP-DAY-1000",
+            "delivery_action_id": "DEL-C0-WO-X-0012",
+            "event_chain_before": 20
+          },
+          "prev_hash": "d402708d662267ba9da7cf13ef46e506e98c2c32b859190d8ae37409c238e5e7",
+          "event_hash": "876397999e18e9f61eb23f78ecd24c093e45074d0daaf96ed1d7df7776664df4"
+        }
+      ],
+      "event_chain_valid": true
+    }
+  }
+}
